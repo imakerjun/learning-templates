@@ -13,8 +13,8 @@
 ## 빠른 실행
 
 ```bash
-git clone https://github.com/imakerjun/learning-report.git
-cd learning-report
+git clone https://github.com/imakerjun/learning-templates.git
+cd learning-templates/learning-report
 ./serve.sh          # = python3 -m http.server 8080
 # 브라우저에서 http://localhost:8080
 ```

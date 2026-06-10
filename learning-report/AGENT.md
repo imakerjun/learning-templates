@@ -15,8 +15,8 @@
 
 ### 1. 저장소 클론
 ```bash
-git clone https://github.com/imakerjun/learning-report.git
-cd learning-report
+git clone https://github.com/imakerjun/learning-templates.git
+cd learning-templates/learning-report
 ```
 
 ### 2. 참여자 학습 데이터 분석 → 토픽 빈도 추출

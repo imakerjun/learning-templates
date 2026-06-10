@@ -12,8 +12,8 @@
 
 ### 1. 저장소 클론
 ```bash
-git clone https://github.com/imakerjun/doc-lenses.git
-cd doc-lenses
+git clone https://github.com/imakerjun/learning-templates.git
+cd learning-templates/doc-lenses
 ```
 
 ### 2. 대상 문서 읽기 + 원문 저장

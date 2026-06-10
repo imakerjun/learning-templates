@@ -3,3 +3,4 @@ learning-report/data/report.json
 doc-lenses/data/doc.json
 .DS_Store
 __pycache__/
+setup.sh

@@ -19,7 +19,7 @@
 에이전트는 [AGENT.md](AGENT.md)의 절차를 따른다:
 
 ```
-1. git clone https://github.com/imakerjun/doc-lenses.git && cd doc-lenses
+1. git clone https://github.com/imakerjun/learning-templates.git && cd doc-lenses
 2. 대상 문서(URL/텍스트)를 읽는다
 3. 여러 렌즈로 변형해 data/doc.json 생성 + 원문은 data/original.md로 저장
 4. python3 -m http.server 8080          # 정적 서버
@@ -34,8 +34,8 @@
 ## 빠른 실행 (직접)
 
 ```bash
-git clone https://github.com/imakerjun/doc-lenses.git
-cd doc-lenses
+git clone https://github.com/imakerjun/learning-templates.git
+cd learning-templates/doc-lenses
 ./serve.sh            # = python3 -m http.server 8080
 # 브라우저에서 http://localhost:8080
 ```
