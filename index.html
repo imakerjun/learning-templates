@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>학습 템플릿 — Learning Templates</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #ffffff; --text: #37352f; --text-light: #787774; --text-faint: #9b9a97;
+      --border: #e9e9e7; --border-strong: #d3d2ce; --subtle: #f7f7f5; --accent: #2383e2;
+      --shadow: 0 1px 2px rgba(15,15,15,.05), 0 2px 8px rgba(15,15,15,.04);
+      --font: "Pretendard Variable", Pretendard, ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", sans-serif;
+      color-scheme: light dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:#191919; --text:#e6e6e4; --text-light:#9b9a97; --text-faint:#6c6b67;
+        --border:#2e2e2c; --border-strong:#474743; --subtle:#222220; --accent:#5ba3e6;
+        --shadow:0 1px 2px rgba(0,0,0,.4), 0 2px 10px rgba(0,0,0,.3);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font); color: var(--text); background: var(--bg); line-height: 1.5;
+      display: flex; justify-content: center; min-height: 100vh; }
+    .page { width: 100%; max-width: 760px; padding: 80px 48px 100px; }
+    .doc-icon { font-size: 52px; display: block; margin-bottom: 16px; }
+    h1 { font-size: 34px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .subtitle { font-size: 15.5px; color: var(--text-light); line-height: 1.6; margin-bottom: 40px; max-width: 560px; }
+    .cards { display: grid; gap: 14px; }
+    .card {
+      display: flex; gap: 16px; align-items: flex-start; text-decoration: none; color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px; padding: 22px 22px;
+      transition: box-shadow .18s ease, border-color .18s ease, transform .1s ease;
+    }
+    .card:hover { box-shadow: var(--shadow); border-color: var(--border-strong); transform: translateY(-1px); }
+    .card .ic { font-size: 30px; flex-shrink: 0; }
+    .card h2 { font-size: 17px; font-weight: 700; margin-bottom: 5px; letter-spacing: -0.01em; }
+    .card p { font-size: 13.5px; color: var(--text-light); line-height: 1.6; }
+    .card .go { margin-left: auto; color: var(--text-faint); font-size: 18px; align-self: center; flex-shrink: 0; }
+    .foot { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border);
+      font-size: 12.5px; color: var(--text-faint); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .foot a { color: var(--text-light); text-decoration: none; }
+    @media (max-width: 640px) { .page { padding: 56px 22px 80px; } h1 { font-size: 27px; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <span class="doc-icon">🧰</span>
+    <h1>학습 템플릿</h1>
+    <p class="subtitle">에이전트에게 주는 학습 템플릿 모음. 원하는 템플릿을 고르거나, 에이전트에게 의도만 말하면 알아서 골라 채워준다.</p>
+    <div class="cards">
+      <a class="card" href="./learning-report/">
+        <span class="ic">📊</span>
+        <span>
+          <h2>학습 리포트 — learning-report</h2>
+          <p>내 학습 활동을 분석해 한 장으로. 관심 토픽의 변화량(drift) 차트, 보기 전 예측 퀴즈, 에릭슨·비요크 렌즈의 해석과 다음 한 걸음.</p>
+        </span>
+        <span class="go">→</span>
+      </a>
+      <a class="card" href="./doc-lenses/">
+        <span class="ic">🔍</span>
+        <span>
+          <h2>문서 렌즈 — doc-lenses</h2>
+          <p>문서 하나를 여러 렌즈로 변형해 학습. 이름의 어원 가추, 해리포터·포켓몬 비유, 트레이너 미니게임, 셀프 퀴즈, 원문 검증까지.</p>
+        </span>
+        <span class="go">→</span>
+      </a>
+    </div>
+    <div class="foot">
+      <span>learning-templates · 단일 HTML 템플릿 모음</span>
+      <a href="https://github.com/imakerjun/learning-templates" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</body>
+</html>

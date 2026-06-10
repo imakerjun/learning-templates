@@ -1,0 +1,5 @@
+# 참여자별 데이터는 로컬에만
+learning-report/data/report.json
+doc-lenses/data/doc.json
+.DS_Store
+__pycache__/
